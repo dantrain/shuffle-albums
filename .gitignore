@@ -33,11 +33,8 @@ yarn-error.log*
 # vercel
 .vercel
 
-# next-pwa
-/public/sw.js
-/public/workbox*
-
 # typescript
+next-env.d.ts
 tsconfig.tsbuildinfo
 
 # Ignoring Claude for now
