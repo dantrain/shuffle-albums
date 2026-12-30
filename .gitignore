@@ -34,6 +34,7 @@ yarn-error.log*
 .vercel
 
 # typescript
+next-env.d.ts
 tsconfig.tsbuildinfo
 
 # Ignoring Claude for now
