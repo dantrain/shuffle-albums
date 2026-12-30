@@ -1,12 +1,6 @@
 /** @type {import('next').NextConfig} */
-const withPWA = require("next-pwa")({
-  dest: "public",
-  disable: process.env.NODE_ENV !== "production",
-});
-
-module.exports = withPWA({
+module.exports = {
   reactStrictMode: true,
-  turbopack: {},
   images: {
     remotePatterns: [
       {
@@ -16,4 +10,4 @@ module.exports = withPWA({
     ],
     unoptimized: true,
   },
-});
+};
